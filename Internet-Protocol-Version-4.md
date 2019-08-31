@@ -12,4 +12,4 @@ How to Configure in Windows 10
 * If manually, apply the IP address as needed
 
 Used in the Lab
-* This furthers my understanding of the lab because we manually configured to IP address to connect to the firewall we created. We set the IP address to 10.0.5.100, subnet mask to 255.255.255.0 and the default gateway to 10.0.5.2. 
+* This furthers my understanding of the lab because we manually configured to IP address to connect to the firewall we created. We set the IP address to 10.0.5.100, subnet mask to 255.255.255.0 and the [[default gateway]] to 10.0.5.2. 
