@@ -7,4 +7,4 @@ What is DNS?
     * Recursive: when this query is sent to a DNS server, the DNS server  has to return one of two responses:
         * resource record containing the IP address associated with the hostname requested
         * error message stating the hostname or domain does not exist for any DNS server
-    * Inversive: the [[DNS resolver]] sends a request to a DNS server to resolve the hostname associated with a known IP address. Must search through all domains to provide the correct answer. 
+    * Inversive: the DNS resolver sends a request to a DNS server to resolve the hostname associated with a known IP address. Must search through all domains to provide the correct answer. 
