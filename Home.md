@@ -7,3 +7,4 @@
 # Topics
 * [[OpnSense]]
 * [[DNS]]
+* [[Setting Static Ip Address]]
