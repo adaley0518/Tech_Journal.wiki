@@ -8,3 +8,4 @@
 * [[OpnSense]]
 * [[DNS]]
 * [[Setting Static Ip Address]]
+* [[Secured SSH]]
