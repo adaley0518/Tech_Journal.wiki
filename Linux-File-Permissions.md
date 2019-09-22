@@ -6,14 +6,18 @@ Linux PuTTY file permissions
     * ls /home (check if users exist)
 
 * Make Directory:
-    * mkdir /(directory name)
+    * mkdir /[directory name]
     * ls -l /  (will check if the directory was created)
-    * rmdir /(directory name) (will remove directory)
+    * rmdir /[directory name] (will remove directory)
+
+* Make file:
+    * touch [filename.txt] (create file)
+    * rm [filename] (remove file)
 
 * New Groups/Add Members:
     * root directory
     * groupadd (input group name)
-    * usermod -aG (group name) (user to add to group)
+    * usermod -aG [groupname] (user to add to group)
 
 * Change rwx Directory and File permissions:
     * root Directory
@@ -25,5 +29,5 @@ Linux PuTTY file permissions
     * ls -ld /directory ( shows the permissions to the file)
     * chgrp name_of_group /directory
         * will change the group name of the directory 
-    * chown (input user name) /directory/filename (this will change the owner of a file/ will have to change group name as well ^)
+    * chown [input user name] /directory/filename (this will change the owner of a file/ will have to change group name as well ^)
 
