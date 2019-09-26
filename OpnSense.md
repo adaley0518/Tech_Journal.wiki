@@ -24,7 +24,7 @@
         * NO DHCP
         * LAN IP address 10.0.5.2 (every student is the same/gateway too)
         * 24 bit subnet mask
-        * NO upstream LAN gateway, press <ENTER> (you are the gateway)
+        * NO upstream LAN gateway, press "ENTER" (you are the gateway)
         * NO DHCP
         * Press <ENTER> to pass IPv6 configuration
         * do not enable a LAN DHCP Server
