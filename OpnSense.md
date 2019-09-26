@@ -17,7 +17,7 @@
         * WAN upstream gateway is 10.0.17.2
         * use gateway as IPv4 name server
         * NO IPv6, NO DHCP
-        * Press <ENTER> to pass IPv6 configuration
+        * Press "ENTER" to pass IPv6 configuration
         * NO to HTTP for the GUI
     * Select 2 (again)
         * select 1 to pick LAN interface
@@ -26,7 +26,7 @@
         * 24 bit subnet mask
         * NO upstream LAN gateway, press "ENTER" (you are the gateway)
         * NO DHCP
-        * Press <ENTER> to pass IPv6 configuration
+        * Press "ENTER" to pass IPv6 configuration
         * do not enable a LAN DHCP Server
         * No revert to HTTP
 
