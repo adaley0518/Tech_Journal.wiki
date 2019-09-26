@@ -6,6 +6,8 @@
     * LAN interface change to em1
     * When prompted for an optional interface, enter
     * The interfaces should have successfully changed
+        * WAN -> em0
+        * LAN -> em1
 * Step 2: set Interface IP address
     * Select 2 (set interface IP address)
         * select 2 again for WAN interface
