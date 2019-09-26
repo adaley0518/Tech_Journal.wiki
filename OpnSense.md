@@ -12,7 +12,7 @@
     * Select 2 (set interface IP address)
         * select 2 again for WAN interface
         * NO DHCP to configure WAN IPv4 address
-        * enter address of 10.0.17.x, (x was assigned /24 octet)
+        * enter address of 10.0.17.x, (x was assigned /24 octet) == 10.0.17.115
         * 24 bit submask
         * WAN upstream gateway is 10.0.17.2
         * use gateway as IPv4 name server
