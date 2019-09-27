@@ -4,5 +4,5 @@
 
 
 Important Information
-*[[IE Enhanced Security Configuration]]
-*[[Configure DHCP Services with PuTTY]]
+    * [[IE Enhanced Security Configuration]]
+    * [[Configure DHCP Services with PuTTY]]
