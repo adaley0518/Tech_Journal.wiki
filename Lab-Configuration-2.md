@@ -114,12 +114,35 @@ Prerequisites:
                 * same steps as ADM but no adm and skip addition to the Admin Group
     * Note: only log in as amber.daley or amber.daley-adm depending on privileges
 
+13. Preparing WKS01- to join amber.local
+    * set wks01 DNS to 10.0.5.5
+        * IPv4 properties of ethernet0
+    * powershell
+        * hostname: wks01-amber
+        * whoami: wks01-amber\amber.daley-loc
+        * ping fw01-amber: shouldn't work
+        * nslookup 10.0.5.2: unknown --> 10.0.5.2 & fw01-amber.amber.local --> 10.0.5.5
+        * nslookup fw01-amber.amber.local: unknown --> 10.0.5.5 & fw01-amber.amber.local --> 10.0.5.2
+        * ping fw01-amber.amber.local: should work
+        * ping amber.local: should work
 
+14. Joining wks01 to your new domain (control panel, system)
+    * if hostname isn't wks01-amber change it
+    * Window security --> Computer Name/Domain Changes
+        * username: amber.daley-adm and pass
+    * if went well should say welcome to the amber domain
+    * and restart wks01
 
-    
-
-        
-
-
-
-        
+15. If time check:
+    * ad01
+    * got to the active directory users and computers 
+        * go to amber.local
+        * computers
+            * should see WKS01-AMBER
+    * sign out of wks01 and sign in as
+        *user: amber.daley@amber
+        *pass: whatever is set
+    * once in go to powershell
+        * nslookup 10.0.5.2: should see all the info for ad01 --> 10.0.5.5 and fw01 --> 10.0.5.2
+        * nslookup fw01-amber: same results
+        * nslookup amber.local: ad01 --> 10.0.5.5 and amber.local --> 10.0.5.5
