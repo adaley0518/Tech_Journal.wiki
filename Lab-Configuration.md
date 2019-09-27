@@ -23,6 +23,10 @@
         * should see administrator group added
 
 4. Configure the IPv4 properties [[Internet Protocol Version 4]]
+    * IP Address: 10.0.5.100
+    * Subnet mask: 255.255.255.0
+    * Default Gateway: 10.0.5.2
+    * DNS Server: 10.0.5.2
 
 5. Hostname/computer name should be set to wks01-amber
     * control panel
