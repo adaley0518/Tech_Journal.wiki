@@ -52,7 +52,7 @@
         * System Wizard: Set Root Password
             * up to you, remember if reset
 
-If time check:
+7. If time check:
     * fw01: ping -c 1 champlain.edu
     * wks01: powershell
         * whoami
