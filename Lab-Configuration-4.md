@@ -2,7 +2,7 @@ Steps for Lab Configuration
 
 1. might have to install DHCP servers. yum install dhcp?
 
-2. steps to disable [[IE Enhances Security Configuration]]
+2. steps to disable [[IE Enhanced Security Configuration]]
 
 3.Install [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
     * run 'putty-64bit-0.72-installer.msi
