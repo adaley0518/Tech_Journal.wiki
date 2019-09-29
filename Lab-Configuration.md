@@ -1,3 +1,4 @@
+[Configuration](https://docs.google.com/document/d/1Jd53F3DOzu0TCxPZAok_nE6UUNXNJprbxJMIrb4JFZI/edit)
 1. Start with the fw01 vm go to the user settings.
     * The first network adapter should be assigned to WAN
     * the second network assigned to LAN-amber and make sure it is connected
