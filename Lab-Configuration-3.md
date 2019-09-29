@@ -1,4 +1,4 @@
-Steps for Lab Configuration
+Steps for Lab [Configuration](https://docs.google.com/document/d/1S3kK6j3pzF0taKme3Q54h9oQrq7OreXSzdUtOaIh2pw/edit#heading=h.4t7nt7wg2rro)
 
 1. Networking dhcp01 vm
     * edit the settings for the network to sys255-b-lan
