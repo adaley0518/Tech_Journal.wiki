@@ -1,4 +1,4 @@
-Steps for Lab Configuration
+Steps for Lab [Configuration](https://docs.google.com/document/d/1ZAFm9UwEEm9y9CcN2NNMJpkiIVICDZrTpvDfzJccgYw/edit)
 
 1. might have to install DHCP servers. yum install dhcp?
 
