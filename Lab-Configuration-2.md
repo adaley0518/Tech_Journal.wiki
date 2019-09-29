@@ -1,6 +1,8 @@
 Prerequisites: 
 * wks01 should be able to ping champlain.edu via the default gateway at 10.0.5.2
 
+[Configuration](https://docs.google.com/document/d/1vK95pfNR-prbqw81GcaRH3X0n1j8WvMiWm1h-Fh6j4c/edit#heading=h.2ijma45asmp2)
+
 1. Adjust the network adapter for ad01
     * network adapter: LAN
 
