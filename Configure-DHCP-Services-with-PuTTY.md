@@ -2,7 +2,7 @@ Become the system user or root:
 
     * command 'sudo -i' will go to root
     * (nano or vi) /etc/dhcp/dhcpd.conf
-    * Type carefully into file:
+    * Type carefully into file under the comments:
 
 subnet 10.0.5.0 netmask 255.255.255.0 {
 
