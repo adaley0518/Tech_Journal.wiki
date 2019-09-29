@@ -7,10 +7,10 @@ Steps for Lab Configuration
         * then follow --> [[Setting Static Ip Address]] for nmtui application
         * after add a privileged user
             * log in as root
-            * # useradd amber
-            * # passwd amber (make password)
-            * # usermod -aG wheel amber
-            * # exit
+            * type 'useradd amber'
+            * type 'passwd amber' (make password)
+            * type 'usermod -aG wheel amber'
+            * type 'exit'
             * log back in as amber
 
 2. Network Testing
