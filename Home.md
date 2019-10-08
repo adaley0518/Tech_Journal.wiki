@@ -10,3 +10,4 @@
 * [[Setting Static Ip Address]]
 * [[Secured SSH]]
 * [[Linux File Permissions]]
+* [[Mapped Drive]]
