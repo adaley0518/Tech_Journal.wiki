@@ -1,4 +1,4 @@
-In web01-amber vm:
+In web01-amber [vm](https://phoenixnap.com/kb/install-apache-on-centos-7):
 1. command: sudo yum install httpd
 2. Add ports 80/tcp * 443/tp
     * command: sudo firewall-cmd --permanent --add-port=80/tcp
