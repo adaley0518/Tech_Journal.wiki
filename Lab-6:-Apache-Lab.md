@@ -1,3 +1,3 @@
 
 * [[Linux Domain Join]]
-* [[Apache Installation + firewall-cmd Configuration]]
+* [[Apache Installation and firewall-cmd Configuration]]
