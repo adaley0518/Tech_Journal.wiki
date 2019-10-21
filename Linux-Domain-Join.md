@@ -2,7 +2,7 @@ Using web01 server or ad vm PuTTY
 * for PuTTY:# ssh amber@web01-amber
     * then: cd /var/www/html
 1. root command# sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd
-2. ( use PuTTY on ad if not already) next command# realm join --user=amber.daley-adm@amber.local amber.local
+2. ( use PuTTY on ad if not already/ also root) next command# realm join --user=amber.daley-adm@amber.local amber.local
     * will ask for the password
 3. next command# realm list
     * should display all the information for amber.local
