@@ -7,3 +7,5 @@ Using web01 server or ad vm PuTTY
 3. next command# realm list
     * should display all the information for amber.local
 4. log out and then log back in as a domain user (alice)
+5. go to Active Directory Users and Computers
+6. under computer should see web01-amber if joined correctly
