@@ -57,6 +57,54 @@ Next, is ad01 Server Core configuration:
     * click 5 to make windows update settings to Manual
     * Now reboot
 * Now, we are going to install the Active Directory
-    * 
+    * you are going to want to type cd.. until you are out of all the directories
+    * now type in the command: 'cd \Windows\System32\en-US'
+    * then type 'powershell'
+    * use the command 'Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
+* Now, install the forest
+    * command: Install-ADDSForest -DomainName yourfirstname.local
+* After installation, you should be able to see your the administrative user
+    * type whoami --> yourfirstname\administrator (this will be important to remember for setting up the rest of the network
 
+Next, we are going to join wks01 to the domain we just created
+* your gonna go to system settings again, change settings for the computer name
+* then click change but click domain and enter 'yourfirstname.local'
+* hit okay, if it asks for administrative user name and password, use the following (this is were the domain was created)
+    * yourfirstname\administrator
+    * and your ad01 password
+
+Next, we will configure mgmt01
+* make sure Network Adapter is set to LAN
+* once again use scongfig from the command prompt to update the settings as follows
+    * IP address: 10.0.5.10
+    * Netmask: 255.255.255.0
+    * gateway: 10.0.5.2
+    * DNS should be set to the IP of ad01(10.0.5.5)
+    * hostname: mgmt01-firstname
+    * join to yourname.local
+* after restarting, login to the domain not the local host
+* using the server manager on mgmt01, install the following features (uncheck anything the is not on this list)
+    * Remote Server Administration Tools
+        * Role Administration Tools
+            * AD DS and AD LDS Tools
+            * DHCP Server Tools
+            * DNS Server Tools
+            * File Service Tools
+* Now add ad01 as a new server
+
+Next, we are gonna add Domain Users
+* add a normal user (uncheck change password)
+    * left click on the your domain and input information yourfirst.lastname
+* add a named domain admin (uncheck change password)
+    * left click on the domain and input information yourfirst.lastname-adm (may need to Domain Admin group)
+
+Finally, create DNS records for our zones
+* Create a Reverse Lookup Zone for the 10.0.5 netowrk
+* Create an A record and PTR for fw01-yourname
+    * just check off the box to create PTR record
+    * apply and then ok
+* manually add the PTR records for ad01 and mgmt01
+* now logout and then re-login as first.last-adm@yourname.local
+
+            
 
