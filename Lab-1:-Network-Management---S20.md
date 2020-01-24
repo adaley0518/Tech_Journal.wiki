@@ -68,7 +68,7 @@ Install SNMP Tools on MHMT01
 * install SNMP-Tools Remote Administration Feature on MGM01
 
 Enable Remote Management on AD01
-* invoke a [[Remote PowerShell Session]] with AD01 from mgmt01
+* invoke a Remote PowerShell Session with AD01 from mgmt01
     * This will allow the remote computer management for ad01
 * Change the firewall rules once in the PowerShell session 
     * command: Set-NetFirewallRule -DisplayGroup "Remote Event Log Management" -Enabled True
