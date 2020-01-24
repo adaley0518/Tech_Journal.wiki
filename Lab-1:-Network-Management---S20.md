@@ -68,6 +68,16 @@ Install SNMP Tools on MHMT01
 * install SNMP-Tools Remote Administration Feature on MGM01
 
 Enable Remote Management on AD01
-* invoke a [[Remote Powershell Session]] with AD01 from mgmt01
+* invoke a [[Remote PowerShell Session]] with AD01 from mgmt01
     * This will allow the remote computer management for ad01
+* Change the firewall rules once in the PowerShell session 
+    * command: Set-NetFirewallRule -DisplayGroup "Remote Event Log Management" -Enabled True
+* open Remote Computer Management on AD01 (there should be no error)
 
+SNMP Service Security PRoperties on AD01
+* go to 'Services and Applications' --> "Services"
+* find SNMP Service, right-click for properties
+* go to 'Security'
+    * add 'SYS265' to the community names
+    * add 'nmon01-yourname'as a host and remove localhost
+* restart SNMP Service on ad01
