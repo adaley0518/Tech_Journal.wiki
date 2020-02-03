@@ -1,0 +1,1 @@
+Lab 2: CentOS 8. This lab 
