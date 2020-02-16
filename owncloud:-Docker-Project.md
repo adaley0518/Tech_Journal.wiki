@@ -45,4 +45,5 @@ Configuration for owncloud with Docker
     * should see owncloud and asked to make an admin account
     * sign in with admin account 
     * Congrats, you should be in owncloud!
+    * [Video Demo](https://drive.google.com/file/d/1w32-x1mIYVhkvxxlv3X8U-S4x3CkXoDf/view)
 
