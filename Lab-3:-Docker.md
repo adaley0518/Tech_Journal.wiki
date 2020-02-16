@@ -63,7 +63,7 @@ Installing Docker
     * install packages 
         * sudo apt install apt-transport-https ca-certificates curl software-properties-common
     * add GPG key for official Dcoker repository
-        * curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+        * (curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -)
     * add the Docker repository to APT sources
         * sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu bionic stable"
     * update package databases
