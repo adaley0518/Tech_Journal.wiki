@@ -48,7 +48,7 @@ CA:
 * cd /etc/pki/CA
 * touch index.txt
 * echo 1000 > sesrial
-* openssl genrsa -des3 -our private/cakey.pem 2048
+* openssl genrsa -des3 -out private/cakey.pem 2048
 * openssl req -new -x509 -days 365 -key private/cakey.pem -out cacert.pem
     * organization name: Skiff101
 
@@ -58,14 +58,14 @@ Web Server:
 * scp -c blowfish websrv.csr amebr@ip:~
 
 CA:
-* openssl ca -out websrv.crt -infiles websrc.csr
+* openssl ca -out websrv.crt -infiles websrv.csr
 * scp -c blowfish websrv.crt root@ip:~
 
 HTTPS
 ***
 Web Server:
 * cp websrv.crt /etc/pki/tls/certs
-* cp /var/www/html/websrc.key /etc/pki/tls/private (or just file)
+* cp /var/www/html/websrv.key /etc/pki/tls/private (or just file)
 * yum -y install mod_ssl
 * vi /etc/httpd/conf.d/ssl.conf
     * change SSLCertificateFile path & SSLCertificateKeyFile path
