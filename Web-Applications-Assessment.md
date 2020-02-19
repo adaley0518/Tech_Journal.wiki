@@ -20,3 +20,19 @@ Web Server
 
 HTML Page Creation
 ***
+Web Server
+* cd /var/www/html
+* vi index.html
+* html code
+~~~
+<html>
+<head><strong> Amber's Webpage </strong>
+<title> SEC260 Assesment </title>
+</head>
+<br />
+<br />
+<body> 
+Assessment webpage, hopefully I pass! 
+</body>
+</html>
+~~~
