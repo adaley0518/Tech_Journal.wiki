@@ -71,6 +71,8 @@ Lab 4: The point of this lab is to learn how to use GIT to have access to file c
 7. Create a Script for Passwordless User
     * the script is written in the secure-ssh.sh 
         * [Script](https://raw.githubusercontent.com/vtfox3/tech-journal/master/sys265/linux/centos7/secure-ssh.sh)
+    * create new user
+        * ./secure-ssh-.sh (newuser)
         * if all goes well, you should be able to login on ssh wihtout a password
 
     
