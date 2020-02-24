@@ -26,8 +26,7 @@ Network Configuration with Netplan
 * apply configuration
     * sudo netplan apply
 * Restart network service
-    * sudo systemctl restart network-manager
-    * sudo systemctl restart system-networkd
+    * sudo systemctl restart systemd-networkd
 * Verify IP address
     * ip a
 
