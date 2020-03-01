@@ -17,7 +17,7 @@ network:
                 - amber.local
     version: 2
 ~~~
-    * [Lab 3: Ubuntu configuration](https://github.com/adaley0518/Tech_Journal/wiki/Lab-3%3A-Docker) 
+    * [Ubuntu Configuration](https://github.com/adaley0518/Tech_Journal/wiki/Lab-3%3A-Docker)
 * ansible01 IP: 10.0.5.91/24
 * ansible02 IP: 10.0.5.92/24
     * use nmtui for network configuration
