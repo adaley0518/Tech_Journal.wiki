@@ -23,7 +23,7 @@ network:
         * use nmtui for network configuration
     * create sudo user for _you_ and _deployer_
     * on mgmt01 add DNS A and PTR records
-
+***
 Step 2: Install Ansible on controller
     * sudo apt-add-repository ppa:ansible/ansible
     * sudo apt-get update
