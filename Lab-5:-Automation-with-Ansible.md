@@ -4,6 +4,7 @@ Step 1: Set up network for controller, ansible 1, and ansible 2
 * network adapter to LAN
 * controller IP: 10.0.5.90
     * use netplan and hostnamectl
+    * [Ubuntu Configuration](https://github.com/adaley0518/Tech_Journal/wiki/Lab-3%3A-Docker)
 ~~~
 network:
     ethernets:
@@ -17,7 +18,6 @@ network:
                 - amber.local
     version: 2
 ~~~
-    * [Ubuntu Configuration](https://github.com/adaley0518/Tech_Journal/wiki/Lab-3%3A-Docker)
 * ansible01 IP: 10.0.5.91/24
 * ansible02 IP: 10.0.5.92/24
     * use nmtui for network configuration
