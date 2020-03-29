@@ -1,4 +1,5 @@
 Network build
+* Will need 4 Ubuntu vm's, could use more depending on build
 * Client Server: 10.0.5.90
 * Master Server: 10.0.5.91
 * Chunk 1 Server: 10.0.5.93
