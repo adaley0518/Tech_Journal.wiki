@@ -9,4 +9,7 @@ Master Server
 * _cp /var/lib/lizardfs/metadata.mfs.empty /var/lib/lizardfs/metadata.mfs_
 * _systemctl enable lizardfs=master_
 * _service lizardfs-master start_
+***
+Client Server
+
 
