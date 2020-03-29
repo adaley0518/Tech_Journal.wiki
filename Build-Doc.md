@@ -1,4 +1,3 @@
-# Build Doc
 Master Server
 * _apt-get install lizardfs-master_
 * _cd /usr/share/doc/lizardfs-master/examples_
