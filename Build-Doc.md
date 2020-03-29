@@ -1,5 +1,8 @@
 Network build
-* Will need 4 Ubuntu vm's, could use more depending on build
+* Will need 4 Ubuntu VM's, could use more depending on build
+    * all connected to LAN 
+    * each chunk has 2 disks
+    * client will have web server
 * Client Server: 10.0.5.90
 * Master Server: 10.0.5.91
 * Chunk 1 Server: 10.0.5.93
