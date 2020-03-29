@@ -48,4 +48,11 @@ Chunk Server
 * _vi mfschunkserver.cfg_ 
 
 ![chunkserver conf](https://user-images.githubusercontent.com/54746777/77838729-79005080-7144-11ea-8847-8de9b2fea334.PNG)
-
+* _vi /etc/hosts/_
+* _10.0.5.91 master-group14_
+* _mkdir /mnt/disk1_
+* _mkdir /mnt/disk2_
+* _chown -R lizardfs:lizardfs /mnt/disk1_
+* _chown -R lizardfs:lizardfs /mnt/disk2_
+* _systemctl enable lizardfs-chunkserver_
+* _service lizardfs-chunkserver start_
