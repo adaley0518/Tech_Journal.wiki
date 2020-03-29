@@ -1,3 +1,9 @@
+Network build
+* Client Server: 10.0.5.90
+* Master Server: 10.0.5.91
+* Chunk 1 Server: 10.0.5.93
+* Chuck 2 Server: 10.0.5.94
+***
 Master Server
 * _apt-get install lizardfs-master_
 * _cd /usr/share/doc/lizardfs-master/examples_
