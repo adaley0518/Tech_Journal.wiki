@@ -1,4 +1,5 @@
 Network build
+* set gateway to 10.0.5.2, DNS to 10.0.5.5
 * Will need 4 Ubuntu VM's, could use more depending on build
     * all connected to LAN 
     * each chunk has 2 disks
