@@ -44,5 +44,7 @@ Chunk Server
 * _cd ~_
 * _cd /etc/lizardfs/_
 * _vi mfshdd.cfg
+![mfshhd file](https://user-images.githubusercontent.com/54746777/77838698-3b032c80-7144-11ea-8fd1-028f52377770.PNG)
+* _vi mfschunkserver.cfg_
 
 
