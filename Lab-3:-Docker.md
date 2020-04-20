@@ -20,6 +20,7 @@ network:
             gateway4: 10.0.5.2
             nameservers:
                 addressess: [10.0.5.5]
+                search: [amber.local]
 ```
 
 * save file and exit
