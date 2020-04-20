@@ -9,7 +9,8 @@ Network Configuration with Netplan
     * sudo vi /etc/netplan/50-cloud-init.yaml
     * the configurations follow:
 
-`network:
+```
+network:
     Version: 2
     ethernets:
         ens160:
@@ -18,7 +19,8 @@ Network Configuration with Netplan
                 - 10.0.5.12/24
             gateway4: 10.0.5.2
             nameservers:
-                addressess: [10.0.5.5]`
+                addressess: [10.0.5.5]
+```
 
 * save file and exit
 * test configuration, accept changes
